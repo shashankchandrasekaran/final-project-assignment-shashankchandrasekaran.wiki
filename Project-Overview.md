@@ -1,10 +1,12 @@
 # Overview
-ghgsaghgsahgshgsahgsahgsahghsaghsag
-aghgsahgsahgsahgsahgsa
-ghaghsaghsahgsahgsa
 TBD: Add your project overview, including goals and motivation.
 Include at least one block diagram showing all hardware components and interactions.
 
+## Goals
+
+## Motivation
+
+## Block Diagram
 
 # Target Build System
 TBD: Mention whether you plan to use buildroot or Yocto.
