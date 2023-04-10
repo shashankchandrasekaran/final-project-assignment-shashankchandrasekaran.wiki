@@ -7,7 +7,7 @@ Overall, this project aims to improve home security by using advanced image proc
 
 ## Goals
 * Build custom Linux distribution images for the target Raspberry Pi devices using Buildroot.
-* Integrate the PIR sensor with the system using UART to enable successful image capture with a USB camera. 
+* Integrate the PIR sensor with the system to enable successful image capture with a USB camera. 
 * Implement image streaming between the client and server using multithreaded socket programming to ensure reliable data transfer.
 * Develop image processing and segmentation algorithms using OpenCV to facilitate accurate face recognition.
 * Integrate the solenoid for automatic door lock/unlock and LED for indicating possible break-in attempts.
