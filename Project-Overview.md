@@ -32,7 +32,7 @@ Following additional hardware we would be used:
 5) LED
 
 # Open Source Projects Used
-* [openCV](https://opencv.org/)
+* [OpenCV](https://opencv.org/)
 * [Node-RED](https://nodered.org/)
 * https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/
 * https://core-electronics.com.au/guides/face-identify-raspberry-pi/
@@ -45,6 +45,7 @@ Following additional hardware we would be used:
 * Deploying actual Linux image into Raspberry Pi
 * Interfacing Camera through USB
 * Integrating PIR sensor, Solenoid and LED through GPIO pins
+* Implementing image processing and face recognition algorithms using OpenCV
 
 # Shared Material
 N/A
