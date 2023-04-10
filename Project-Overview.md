@@ -1,6 +1,7 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+The proposed project involves the use of two Raspberry Pi devices to create a home security system. One Raspberry Pi is configured as a socket client and is equipped with a Logitech Camera and a PIR motion sensor. It captures images whenever motion is detected and sends them over TCP to the other Raspberry Pi device, which is set up as a server.
+The server Raspberry Pi processes the received image stream using openCV, which involves segmentation and comparison with known faces to determine if the person on the camera is an intruder or not. In case the face is recognized, the system unlocks the door using a solenoid, whereas if the face is not recognized, an LED is turned on to indicate a possible break-in attempt.
+Overall, this project aims to improve home security by using advanced image processing techniques to accurately identify potential intruders.
 
 ## Goals
 
