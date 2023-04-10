@@ -6,22 +6,33 @@ The server Raspberry Pi processes the received image stream using openCV, which 
 Overall, this project aims to improve home security by using advanced image processing techniques to accurately identify potential intruders.
 
 ## Goals
-* hi
+* Build custom Linux distribution images for the target Raspberry Pi devices using Buildroot.
+* Integrate the PIR sensor with the system using UART to enable successful image capture with a USB camera. 
+* Implement image streaming between the client and server using multithreaded socket programming to ensure reliable data transfer.
+* Develop image processing and segmentation algorithms using OpenCV to facilitate accurate face recognition.
+* Integrate the solenoid for automatic door lock/unlock and LED for indicating possible break-in attempts.
 
 ## Motivation
+The home security system project using Raspberry Pi devices is an excellent opportunity to learn essential concepts in Embedded Linux projects while also building upon the concepts learned during class.
+This project involves building custom Linux distributions using Buildroot, integrating sensors and peripherals with Raspberry Pi devices, implementing socket programming for inter-device communication, and developing computer vision algorithms using OpenCV. Moreover, this project provides an opportunity to implement multithreading and locking concepts for improved system performance, security, and reliability.
 
 ## Block Diagram
 
+
 # Target Build System
-TBD: Mention whether you plan to use buildroot or Yocto.
+The target build system would be Buildroot.
 
 # Hardware Platform
-TBD: Mention hardware platform you plan to use.  Include additional detail about how you plan to support with your build platform, including links to relevant documentation, if not in the list of currently [Supported Hardware](https://github.com/cu-ecen-aeld/aesd-assignments/wiki/Supported-Hardware-Platforms).
-
-TBD: Mention the number and type of boards you would like to borrow from the department for your project or if you plan to source the hardware yourself.
+Two Raspberry Pi 3 boards would be utilized. We will procure these boards from the department.
+Following is the additional hardware we would be using:
+1) PIR sensor
+2) Logitech Camera
+3) Solenoid Valve
+4) Relay (To drive the solenoid)
+5) LED
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+
 
 # Previously Discussed Content
 TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
