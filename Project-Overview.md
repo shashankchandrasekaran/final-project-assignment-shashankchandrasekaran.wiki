@@ -49,16 +49,15 @@ N/A
 
 # Source Code Organization
 
-Buildroot Repository will be hosted at 
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/final-project-shashankchandrasekaran.git
 
-Application code will be hosted in in a repository at 
+Application code will be hosted in in a repository at https://github.com/cu-ecen-aeld/final-project-harshberiwal.git
 
 # Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
 
 ## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+* Shashank Chandrasekaran (shch3704@colorado.edu)
+* Harsh Arun Beriwal (habe1910@colorado.edu)
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
