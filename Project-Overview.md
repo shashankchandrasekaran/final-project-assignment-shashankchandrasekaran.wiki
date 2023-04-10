@@ -18,6 +18,7 @@ This project involves building custom Linux distributions using Buildroot, integ
 
 ## Block Diagram
 [openCV](https://opencv.org/)
+
 [Node-RED](https://nodered.org/)
 
 # Target Build System
