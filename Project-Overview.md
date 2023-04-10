@@ -38,7 +38,7 @@ Following additional hardware we would be used:
 * https://core-electronics.com.au/guides/face-identify-raspberry-pi/
 
 # Previously Discussed Content
-* Socket Programming from assignment 5
+* Socket Programming from assignment 6
 * Custom Linux Image build using Buildroot 
 
 # New Content
