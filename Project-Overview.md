@@ -69,4 +69,4 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
   * Solenoid and LED integration with Pi
 
 # Schedule Page
-
+The project schedule can be found [here](https://github.com/users/shashankchandrasekaran/projects/2)
