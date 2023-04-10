@@ -36,22 +36,22 @@ Following additional hardware we would be used:
 * [Node-RED](https://nodered.org/)
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+* Socket Programming from assignment 5
+* Custom Linux Image build using Buildroot 
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+* Deploying actual Linux image into Raspberry Pi
+* Interfacing Camera through USB
+* Integrating PIR sensor, Solenoid and LED through GPIO pins
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+N/A
 
 # Source Code Organization
-TBD: Modify the content below:
 
-Buildroot or Yocto Repository will be hosted at [TBD]
+Buildroot Repository will be hosted at 
 
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
+Application code will be hosted in in a repository at 
 
 # Group Overview
 TBD: Fill in this section for group projects, delete it for individual projects
