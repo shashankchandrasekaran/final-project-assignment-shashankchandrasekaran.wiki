@@ -6,6 +6,7 @@ The server Raspberry Pi processes the received image stream using openCV, which 
 Overall, this project aims to improve home security by using advanced image processing techniques to accurately identify potential intruders.
 
 ## Goals
+* hi
 
 ## Motivation
 
