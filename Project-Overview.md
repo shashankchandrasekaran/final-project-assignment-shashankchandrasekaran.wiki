@@ -57,6 +57,7 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 
 ## Team project members:
 * Shashank Chandrasekaran (shch3704@colorado.edu)
+> tryinf
 * Harsh Arun Beriwal (habe1910@colorado.edu)
 
 # Schedule Page
