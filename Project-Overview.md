@@ -34,6 +34,8 @@ Following additional hardware we would be used:
 # Open Source Projects Used
 * [openCV](https://opencv.org/)
 * [Node-RED](https://nodered.org/)
+* https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/
+* https://core-electronics.com.au/guides/face-identify-raspberry-pi/
 
 # Previously Discussed Content
 * Socket Programming from assignment 5
