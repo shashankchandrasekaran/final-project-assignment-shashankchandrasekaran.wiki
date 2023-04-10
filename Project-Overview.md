@@ -17,7 +17,8 @@ The home security system project using Raspberry Pi devices is an excellent oppo
 This project involves building custom Linux distributions using Buildroot, integrating sensors and peripherals with Raspberry Pi devices, implementing socket programming for inter-device communication, and developing computer vision algorithms using OpenCV. Moreover, this project provides an opportunity to implement multithreading and locking concepts for improved system performance, security, and reliability.
 
 ## Block Diagram
-
+[openCV](https://opencv.org/)
+[Node-RED](https://nodered.org/)
 
 # Target Build System
 The target build system would be Buildroot.
