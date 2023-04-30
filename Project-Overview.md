@@ -44,7 +44,7 @@ Following additional hardware we would be used:
 * Deploying actual Linux image into Raspberry Pi
 * Interfacing Camera through USB
 * Integrating IR sensor, relay and LED through GPIO pins
-* Implementing image processing and face recognition algorithms using OpenCV
+* Implementing face recognition algorithm using OpenCV
 
 # Shared Material
 * https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot
