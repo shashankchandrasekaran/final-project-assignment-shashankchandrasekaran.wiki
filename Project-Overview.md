@@ -60,15 +60,13 @@ Application code will be hosted in in a repository at https://github.com/cu-ecen
 ## Team project members:
 * Shashank Chandrasekaran (shch3704@colorado.edu)
   * Buildroot Setup on Raspberry Pi
-  * Socket Server implementation
-  * Image processing at server
+  * Socket Server and client implementation
   * Interfacing IR sensor
 
 * Harsh Arun Beriwal (habe1910@colorado.edu)
   * Camera Interfacing
-  * Socket Client implementation
-  * Facial Recognition using OpenCV at server
-  * Solenoid and LED integration with Pi
+  * Facial Recognition using OpenCV at client
+  * Relay and LED integration with Pi
 
 # Schedule Page
 The project schedule can be found [here](https://github.com/users/shashankchandrasekaran/projects/2)
